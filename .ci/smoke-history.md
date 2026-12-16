@@ -203,3 +203,5 @@
     ✖ FUNCTIONAL: Amazon category → dashboard taxonomy mapping
 2026-12-14T23:00:32Z — 41 passed, 1 failed (run 147)
     ✖ FUNCTIONAL: Amazon category → dashboard taxonomy mapping
+2026-12-16T01:25:05Z — 41 passed, 1 failed (run 148)
+    ✖ FUNCTIONAL: Amazon category → dashboard taxonomy mapping
